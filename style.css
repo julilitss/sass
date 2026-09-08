@@ -1,0 +1,54 @@
+.character {
+  background-color: #f0f4f8;
+  border: 2px solid #0077cc;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 300px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+.character_image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+.character_name {
+  margin: 0 0 10px;
+  font-size: 24px;
+  color: #005ea2;
+}
+.character_description {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.character_role {
+  font-size: 14px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.character_button {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+.character_button:hover {
+  background-color: #005ea2;
+}
+.character .character-comment-single {
+  font-style: italic;
+  font-size: 13px;
+  margin-top: 15px;
+  border-top: 1px solid #ccc;
+  padding-top: 8px;
+}
+.character.character-comment-multi {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.4;
+}/*# sourceMappingURL=style.css.map */
